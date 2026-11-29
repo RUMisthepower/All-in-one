@@ -7,6 +7,67 @@
 
 ---
 
+## [1.24] - Ноябрь 2026
+
+### Изменены: 
+ 
+ * Трава в гарден биоме (biomesoplenty\textures\blocks\longgrass1)
+
+ * Пьедестал трофеев (amazingtrophies\textures\blocks\trophy_pedestal)
+
+ * Интерфейс АЕ2 (appliedenergistics2\textures\guis\{bus, states})
+
+ * Интерфейс NEI (nei\textures\gui\{inv, potion, recipebg})
+
+ * Интерфейс NEI (nei\textures\{catalyst_tab, nei_sprites, nei_tabbed_sprites, slot})
+
+ * Коковина (gregtech\textures\blocks\iconsets\{COKE_OVEN*})
+
+ * Инфинити и этёрнал койлы (gregtech\textures\blocks\iconsets\{MACHINE_COIL_ETERNAL*, MACHINE_COIL_INFINITY*})
+
+
+### Добавлены: 
+
+ * DreamCraft монеты (dreamcraft\textures\items\coins\*)
+
+ * DreamCraft Диски, молд и экструдер шейп (dreamcraft\textures\items\{*Disc}; itemMoldFormDrillHead; \MU-metaitem.01\221)
+ 
+ * Средние Рюкзаки разных цветов (backpack\textures\items\backpack_*_medium)
+
+ * Cromatic Tooltips лого, атрибуты и зачарования (chromatictooltips\*)
+
+ * CropsNH урожай и семечки (cropsnh\textures\items\materialLeaf\*) (cropsnh\textures\items\genericSeed\*)
+
+ * CropsNH модули улучшений индустриальной фермы (cropsnh\textures\items\environmentalModule\*)
+
+ * CropsNH прочие картинки (cropsnh\textures\items\*) (cropsnh\textures\gui\*)
+
+ * Baubles стол для терминала (baubles\textures\items\empty_bauble_slot_Terminal)
+
+ * Cooper's Mallet для апгрейда бочек (etfuturum\textures\items\coopers_mallet)
+
+ * мод Fether. Все блоки и предметы (fether\textures\*)
+
+ * GuideNH кнопки, лого, интерфейс (guidenh\textures\guide\*)
+
+ * OpenBlock разные предметы (openblocks\textures\items{sketching_pencil, slimeoff, slimeon, spongeonastick, syringe и прочие})
+
+ * GregTech инструменты и руда в виде предмета (gregtech\textures\items\materialicons\*)
+
+ * ToolBox (gregtech\textures\items\toolbox) + (gregtech\textures\items\gt.Item_Toolbox)
+
+ * GregTech новая система брони и их апгрейдов (textures\items\gt.metaitem.03\{256, 257, 258}) + (gregtech\textures\items\{*armorframe*} + (gregtech\textures\items\{*gt.augment*}
+
+ * Прочие GregTech картинки (gregtech\textures\items\{gt.Item_chaos_Locator, gt.Item_Drone_Remote_Interface, gt.Item_Redstone_Sniffer, gt.MaglevHarness, gt.NetworkAnalyzer, gt.Power_Goggles, gt.tierdDrone3, gt.WirelessHeadphones, gt.rodHighDensityUranium*})
+
+ * Интерфейсы GregTech (gregtech\textures\gui\background\{bronze, chaos_locator, coke_oven, redstone_sniffer} + (gregtech\textures\gui\overlay_slot) + (gregtech\textures\gui\picture)
+
+ * Руда с обводочкой, фрейм боксы, кейсинги, листовой металл sheetmetal (gregtech\textures\blocks\materialicons\*)
+
+ * ctm койлы. все (gregtech\mcpatcher\ctm\coils\*)
+
+---
+
 ## [1.23] - Октябрь 2026
 
 ### Изменены: 
