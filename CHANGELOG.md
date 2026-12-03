@@ -7,6 +7,20 @@
 
 ---
 
+## [1.25] - Декабрь 2026
+
+### Добавлены: 
+ 
+ * AE2 fluid crafting интерфейсы GUI (ae2fc\textures\gui\{fluid_auto_filler, patternMulti, renamer, states2, superStockReplenisher})
+
+ * AE2 Energy Card и Quantum Bridge Card (ae2fc\textures\items\{quantum_bridge_card, energy_card})
+
+ * AE2 интерфейсы GUI (appliedenergistics2\textures\guis\{advanced_inscriber_lock_off, advanced_inscriber_lock_on, cellRestriction, colorApplicator, colorizer, crystalGrowthChamber, lvlemitteradvanced, networkscan, onefilled, patternMulti, SpatialChamber, states, superMEReplenisher, wireless_network_manager, wirelesskit})
+
+ * AE2 предметы (appliedenergistics2\textures\items\{ItemEncodedUltimatePattern, itemMEStackPacket, ItemTunnelPattern, memory_card_hash, ToolColorizer, ToolNetworkVisualiser, ToolWirelessKit, White})
+
+---
+
 ## [1.24] - Ноябрь 2026
 
 ### Изменены: 
