@@ -1,4 +1,4 @@
-# 🎨 All-in-one Texture Pack for GTNH 2.8.4
+# 🎨 All-in-one Texture Pack for GTNH 2.9.x
 
 > 🧱 Сборный текстурпак формата **32×32** из разных источников и от разных авторов
 
