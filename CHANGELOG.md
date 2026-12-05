@@ -7,6 +7,29 @@
 
 ---
 
+## [1.26] - Декабрь 2026
+
+### Добавлены: 
+
+ * Торговый автомат Vending Machine. Все текстуры, голотипы, GUI и анимации (minecraft\mcpatcher\ctm\vendingmachinecasing) + (vendingmachine\textures\*)
+
+ * Электроды (assets\gregtech\textures\items\materialicons\NONE\electrode;
+              assets\gregtech\textures\items\materialicons\CUSTOM\hypogen\electrode;
+              assets\gregtech\textures\items\materialicons\CUSTOM\infinity\electrode;
+              assets\gregtech\textures\items\materialicons\CUSTOM\netherite\electrode)
+
+ * GT Pyrotheum (gregtech\textures\items\materialicons\CUSTOM\pyrotheum\dust_OVERLAY)
+
+### Изменины:
+
+ * Незеритовые инструменты (gregtech\textures\items\materialicons\CUSTOM\netherite\*)
+
+ * Флакс Электрумные инструменты (gregtech\textures\items\materialicons\CUSTOM\fluxed\*)
+
+ * Некоторые Инфинити инструменты (gregtech\textures\items\materialicons\CUSTOM\infinity\*)
+
+---
+
 ## [1.25] - Декабрь 2026
 
 ### Добавлены: 
