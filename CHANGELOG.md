@@ -11,7 +11,7 @@
 
 ### Добавлены: 
 
- * Торговый автомат Vending Machine. Все текстуры, голотипы, GUI и анимации (minecraft\mcpatcher\ctm\vendingmachinecasing) + (vendingmachine\textures\*)
+ * Торговый автомат Vending Machine. Все текстуры, логотипы, GUI и анимации (minecraft\mcpatcher\ctm\vendingmachinecasing) + (vendingmachine\textures\*)
 
  * Электроды (assets\gregtech\textures\items\materialicons\NONE\electrode;
               assets\gregtech\textures\items\materialicons\CUSTOM\hypogen\electrode;
