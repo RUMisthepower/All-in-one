@@ -11,6 +11,8 @@
 
 ### Добавлены: 
 
+ * GT пчелиные соты (gregtech\textures\items\gt.comb\*)
+
  * GT Предметы и Инструменты из SpaceTime (gregtech\textures\items\materialicons\CUSTOM\spacetime\*)
 
  * GT Предметы и Инструменты из Eternity (gregtech\textures\items\materialicons\CUSTOM\eternity\*)
