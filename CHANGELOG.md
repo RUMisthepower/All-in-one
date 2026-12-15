@@ -7,6 +7,34 @@
 
 ---
 
+## [1.27] - Декабрь 2026
+
+### Добавлены: 
+
+ * GT пчелиные соты (gregtech\textures\items\gt.comb\*)
+
+ * GT Предметы и Инструменты из SpaceTime (gregtech\textures\items\materialicons\CUSTOM\spacetime\*)
+
+ * GT Предметы и Инструменты из Eternity (gregtech\textures\items\materialicons\CUSTOM\eternity\*)
+
+ * GT Dim Prismarine (gregtech\textures\items\gt.metaitem.03\265)
+
+ * Kevlar Fiber и Woven Kevlar (gregtech\textures\items\gt.metaitem.03\{192, 193})
+
+ * Nanotube Spool, NanoFibers, NanoParticles, UltraHighTemperatureResistantMesh, SolarSail (gtnhintergalactic\textures\items\*)
+
+### Изменины:
+
+ * GT Предметы и Инструменты из LivingRock (gregtech\textures\items\materialicons\CUSTOM\livingrock\*)
+
+ * GT Предметы и Инструменты из LivingWood (gregtech\textures\items\materialicons\CUSTOM\LivingWood\*)
+
+ * GT Предметы и Инструменты из DreamWood (gregtech\textures\items\materialicons\CUSTOM\Dreamwood\*)
+
+ * Glass Fiber (gregtech\textures\items\gt.metaitem.03\21)
+
+---
+
 ## [1.26] - Декабрь 2026
 
 ### Добавлены: 
