@@ -27,6 +27,8 @@
 
  * Bauble интерфейс (baubles\textures\items\*)
 
+ * Интерфейс основного инвентаря (hodgepodge\textures\gui\*)
+
 ---
 
 ## [1.27] - Декабрь 2026
