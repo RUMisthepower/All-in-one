@@ -162,7 +162,7 @@ jobs:
       - name: Publish Release
         uses: softprops/action-gh-release@v2
         with:
-          name: "Release ${{ github.ref_name }}"
+          name: "2.9.x Release ${{ github.ref_name }}"
           body_path: "RELEASE_NOTES.md"
           draft: false
           prerelease: false
