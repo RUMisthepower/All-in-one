@@ -7,6 +7,38 @@
 
 ---
 
+## [1.29] - Декабрь 2026
+
+### Добавлены:
+
+ * апгрейды индустриального улья (gregtech\textures\items\gt.metaitem.03\{200-229})
+
+ * иконки, вкладки и прочие интерфейсы NEI (nei\textures\gui\recipe\*)
+
+ * 256А динамо хэтч оверлэи (gregtech\textures\blocks\iconsets\OVERLAY_ENERGY_OUT_MULTI_256A*)
+
+ * Pipe Casings (gregtech\textures\blocks\iconsets\{MYSTERIOUSCRYSTAL; NEUTRONIUM; NIOBIUMTITANIUM; TRANSCENDENTMETAL; INFINITY; SPACETIME})
+
+### Изменены: 
+
+ * Магматтер фольга (gregtech\textures\items\materialicons\CUSTOM\magmatter\foil)
+
+ * Рукоятка монтировки (gregtech\textures\items\materialicons\METALLIC\crowbar_OVERLAY)
+
+ * Кнопки Crafting Tweaks (craftingtweaks\gui)
+
+ * Double Magnetohydrodynamically Constrained Star Matter Plate (gregtech\textures\items\materialicons\CUSTOM\MagnetohydrodynamicallyConstrainedStarMatter\plateDouble*)
+
+ * фон ползунка в интерфейсе (nei\textures\gui\widgets\scroll*)
+
+### Исправлено:
+
+ * Инвентарь GUI (hodgepodge\textures\gui\inventory_new)
+
+ * Magmatter Frame Box (gregtech\textures\blocks\materialicons\CUSTOM\magmatter\frameGT*)
+
+---
+
 ## [1.28] - Декабрь 2026
 
 ### Добавлены: 
