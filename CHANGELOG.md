@@ -11,7 +11,7 @@
 
 ### Добавлены:
 
- * апгрейды индустриального улья (gregtech\textures\items\gt.metaitem.03\{200-229})
+ * апгрейды индустриального улья (gregtech\textures\items\gt.metaitem.03\{200-229; 231})
 
  * иконки, вкладки и прочие интерфейсы NEI (nei\textures\gui\recipe\*)
 
