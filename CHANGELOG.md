@@ -7,6 +7,28 @@
 
 ---
 
+## [1.28] - Декабрь 2026
+
+### Добавлены: 
+
+ * Planck-Scale Circuit (dreamcraft\textures\items\itemPlanckCircuit*)
+
+ * Новые вафли (gregtech\textures\items\gt.metaitem.03\{266; 267; 3+9; 269; 270; 271; 272; 273; 274; 275; 276)
+
+ * Optically Enriched Crystalline Boule и вафли из него (gregtech\textures\items\gt.metaitem.03\{721; 272; 273})
+
+ * Маленькие монеты (dreamcraft\textures\items\coins\background\small*)
+
+ * Clay Cast'ы из тинкерс констракта (tinker\textures\items\materials\{clay_cast*}) (tinker\textures\items\patterns\{clay_cast*})
+
+ * CraftingTweaks кнопки GUI (craftingtweaks\gui)
+ 
+ * Cosmetic Armor GUI (cosmeticarmorreworked\textures\gui\*)
+
+ * Bauble интерфейс (baubles\textures\items\*)
+
+---
+
 ## [1.27] - Декабрь 2026
 
 ### Добавлены: 
