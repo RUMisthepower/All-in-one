@@ -6,6 +6,33 @@
 а проект следует [Семантическому версионированию](https://semver.org/lang/ru/).
 
 ---
+## [1.30] - Декабрь 2026
+
+### Исправлены:
+
+ * GUI рецептов NEI - иконки (nei\textures\gui\recipe\{options_tab; tab})
+
+### Добавлены:
+
+ * Sawblade - пилы для мультиблока (gregtech\textures\items\gt.metaitem.01\{102-105})
+
+ * Электромагниты (gregtech\textures\items\gt.metaitem.01\{345-349})
+
+ * Pseudo Star (gregtech\textures\items\gt.metaitem.03\264)
+
+ * Stable Containment Unit'ы из Beam Crafter'а (gregtech\textures\items\gt.metaitem.03\264)
+
+ * Предметы NAC системы (gregtech\textures\items\gt.circuitcomponent\*)
+
+ * Thermal Superconductor (gregtech\textures\items\gt.metaitem.03\759)
+
+ * Lost Quantum Mainframe Rack и Realized Quantum Mainframe Rack (gregtech\textures\items\gt.metaitem.03\{285; 286})
+
+### Изменены:
+
+ * Инфинити койлы (gregtech\mcpatcher\ctm\coils\infinity) + (gregtech\textures\blocks\iconsets\MACHINE_COIL_INFINITY_BACKGROUND*)
+
+---
 
 ## [1.29] - Декабрь 2026
 
